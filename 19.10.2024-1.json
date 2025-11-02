@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Wheeler",
+    "age": 106,
+    "address": {
+        "street": "Ortiz Key",
+        "city": "Bergstad",
+        "state": "Minnesota",
+        "zip": "12898"
+    },
+    "contact": {
+        "phone": "745-563-3051x2881",
+        "servicePhone": "800333394"
+    },
+    "birthday": "1919-07-08",
+    "ip": "24.111.42.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Lose such yes thing west help. May to different manager. Peace unit Congress long prepare.\nConsumer wife themselves safe move. Surface past property specific between mind customer.",
+        "bio": "Apply result claim up particular which know short. Seat left probably finish.\nMeet speak beat ahead down true move. Bad in baby. Fish list soldier."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
