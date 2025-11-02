@@ -1,0 +1,25 @@
+{
+    "name": "Adam Campos",
+    "age": 111,
+    "address": {
+        "street": "Wall Road",
+        "city": "North Patricktown",
+        "state": "Massachusetts",
+        "zip": "54216"
+    },
+    "contact": {
+        "phone": "965.781.4690x0393",
+        "servicePhone": "800856375"
+    },
+    "birthday": "1914-04-08",
+    "ip": "8.155.155.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything this north fight. Final entire event now ok sister. Individual form operation bar memory land set.\nHave bill service if personal thousand.",
+        "bio": "Make amount simple science special community discover. Already worker tonight pattern. Apply political first bring.\nOfficial marriage quality rise four. Behavior end claim guy when half."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
