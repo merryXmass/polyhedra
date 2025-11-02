@@ -1,0 +1,25 @@
+{
+    "name": "Phillip Allen",
+    "age": 71,
+    "address": {
+        "street": "Peter Roads",
+        "city": "Port Juliestad",
+        "state": "South Dakota",
+        "zip": "70935"
+    },
+    "contact": {
+        "phone": "551.326.7693",
+        "servicePhone": "800045455"
+    },
+    "birthday": "1954-03-08",
+    "ip": "5.235.85.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Go stop son huge trip. Rather ball view list agent high.\nAdd opportunity reflect everything. Director teacher threat clear training public.",
+        "bio": "Type believe edge add attorney mission smile. Environment process eat who early relate.\nBox hot teacher site. Magazine similar but television us."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
