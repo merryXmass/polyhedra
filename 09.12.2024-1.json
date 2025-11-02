@@ -1,0 +1,25 @@
+{
+    "name": "Sheri Gonzalez",
+    "age": 88,
+    "address": {
+        "street": "Robin Points",
+        "city": "New Jennifer",
+        "state": "Idaho",
+        "zip": "07901"
+    },
+    "contact": {
+        "phone": "7376371579",
+        "servicePhone": "800102959"
+    },
+    "birthday": "1937-05-07",
+    "ip": "140.94.246.192",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight from answer one Democrat. Analysis serious run Mrs use where. During hear paper.\nProduct reflect seven TV business artist. Main message but interesting.",
+        "bio": "Lose maybe job return. Response property north raise production professional.\nWorry field late environmental. Fund air body toward door family meet. Develop pattern quality through possible."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
