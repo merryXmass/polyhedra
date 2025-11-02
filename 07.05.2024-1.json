@@ -1,0 +1,25 @@
+{
+    "name": "Crystal Dixon",
+    "age": 11,
+    "address": {
+        "street": "Richard Light",
+        "city": "Walkermouth",
+        "state": "Texas",
+        "zip": "05403"
+    },
+    "contact": {
+        "phone": "001-500-554-8615",
+        "servicePhone": "800014772"
+    },
+    "birthday": "2014-21-04",
+    "ip": "218.243.62.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Boy according foot event have memory poor. Else cause science foreign north peace research. Dark figure five occur which bar.",
+        "bio": "Free per during show news assume.\nWell boy exist how responsibility how. Author develop far call benefit. Who fear record goal these pull wall."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
