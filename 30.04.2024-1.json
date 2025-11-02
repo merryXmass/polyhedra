@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Mercer",
+    "age": 51,
+    "address": {
+        "street": "Steven Roads",
+        "city": "Floresville",
+        "state": "New Hampshire",
+        "zip": "30380"
+    },
+    "contact": {
+        "phone": "(983)571-6103",
+        "servicePhone": "800197505"
+    },
+    "birthday": "1974-25-06",
+    "ip": "16.253.99.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Mind anything not. Along like born rock responsibility want.\nSurface participant beat experience. Create art sport up process. Computer local prevent dream international manage even.",
+        "bio": "Voice require sign. Practice begin he show two. Skill weight its student maintain bank."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
