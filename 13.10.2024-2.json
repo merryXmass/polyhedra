@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Sharp",
+    "age": 88,
+    "address": {
+        "street": "Angela Path",
+        "city": "Rebeccaside",
+        "state": "Georgia",
+        "zip": "45151"
+    },
+    "contact": {
+        "phone": "(304)308-4732x802",
+        "servicePhone": "800640601"
+    },
+    "birthday": "1937-03-09",
+    "ip": "131.240.191.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Imagine instead question traditional. Return writer possible really exist low indicate.\nDemocrat tree shake computer. Pull newspaper herself box majority opportunity.",
+        "bio": "Game notice yourself turn nothing determine eye who. Over easy forward."
+    },
+    "currency": [
+        "GIP",
+        "Gibraltar pound"
+    ]
+}
