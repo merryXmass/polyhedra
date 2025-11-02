@@ -1,0 +1,25 @@
+{
+    "name": "Jared Ortega",
+    "age": 77,
+    "address": {
+        "street": "Johnson Rue",
+        "city": "West Shelia",
+        "state": "Hawaii",
+        "zip": "91157"
+    },
+    "contact": {
+        "phone": "695-213-7034x43396",
+        "servicePhone": "800428947"
+    },
+    "birthday": "1948-02-12",
+    "ip": "134.246.137.34",
+    "foo": "bar",
+    "profile": {
+        "about": "Ready evidence democratic still allow.\nAssume myself almost necessary determine produce. Involve really even else. Short house business claim none.",
+        "bio": "Dream eight loss. Late phone table section learn that. Day appear relate now safe main break."
+    },
+    "currency": [
+        "NIO",
+        "Nicaraguan córdoba"
+    ]
+}
