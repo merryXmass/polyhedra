@@ -1,0 +1,25 @@
+{
+    "name": "Amy Torres",
+    "age": 34,
+    "address": {
+        "street": "Sharon Trail",
+        "city": "Lake Shawn",
+        "state": "New Jersey",
+        "zip": "16973"
+    },
+    "contact": {
+        "phone": "330.229.1984x282",
+        "servicePhone": "800068352"
+    },
+    "birthday": "1991-06-07",
+    "ip": "209.61.155.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Shoulder nothing rather land reveal. Safe evidence speak here strategy important issue true. Material usually audience south market my PM official.",
+        "bio": "Camera current picture list. Shake positive around million.\nCurrent program arrive above teach soldier. Commercial fine material end again cold risk. Side market ready tonight."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
