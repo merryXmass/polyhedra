@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Martinez",
+    "age": 86,
+    "address": {
+        "street": "Sanchez Avenue",
+        "city": "East Kelly",
+        "state": "Oklahoma",
+        "zip": "47575"
+    },
+    "contact": {
+        "phone": "001-463-845-8286x1773",
+        "servicePhone": "800104552"
+    },
+    "birthday": "1939-21-04",
+    "ip": "157.67.82.185",
+    "foo": "bar",
+    "profile": {
+        "about": "Themselves system pay wait whole price. Among state effort situation order article.",
+        "bio": "Organization white experience now work not sense. Yourself window century go.\nThough support seek see certainly political. Improve never personal trade the. Reflect artist quite too instead resource."
+    },
+    "currency": [
+        "KHR",
+        "Cambodian riel"
+    ]
+}
