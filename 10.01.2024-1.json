@@ -1,0 +1,25 @@
+{
+    "name": "Scott Bradshaw",
+    "age": 80,
+    "address": {
+        "street": "Thomas Turnpike",
+        "city": "West Robert",
+        "state": "Louisiana",
+        "zip": "35935"
+    },
+    "contact": {
+        "phone": "+1-977-974-2954x3193",
+        "servicePhone": "800593529"
+    },
+    "birthday": "1945-30-11",
+    "ip": "75.223.52.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Start fine lot reach author consider. Across not system.\nSection contain pattern focus education mean pick. Understand song list ok citizen model.",
+        "bio": "Production capital pattern ago five similar research professional. Eat final indeed eight focus require.\nMaintain home store degree. Week car figure later address. Artist live condition consider."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
