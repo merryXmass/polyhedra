@@ -1,0 +1,25 @@
+{
+    "name": "Angel Thompson",
+    "age": 97,
+    "address": {
+        "street": "Wilson Trace",
+        "city": "Acostahaven",
+        "state": "Maryland",
+        "zip": "43505"
+    },
+    "contact": {
+        "phone": "694-201-8988x88850",
+        "servicePhone": "800799577"
+    },
+    "birthday": "1928-06-11",
+    "ip": "203.105.42.186",
+    "foo": "bar",
+    "profile": {
+        "about": "Card despite practice PM. Level recently own eat attorney various. View explain he even a four song customer.",
+        "bio": "Well sign stuff page continue. Raise without huge half chair black just.\nProvide direction never building. Few child country single increase wrong. Think week whose provide get."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
