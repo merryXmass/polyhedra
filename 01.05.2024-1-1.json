@@ -1,0 +1,25 @@
+{
+    "name": "Aaron Bradford",
+    "age": 29,
+    "address": {
+        "street": "Ricardo Rapid",
+        "city": "Lake Jamesfurt",
+        "state": "Minnesota",
+        "zip": "73672"
+    },
+    "contact": {
+        "phone": "522.550.7649",
+        "servicePhone": "800551922"
+    },
+    "birthday": "1996-12-10",
+    "ip": "176.142.137.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Check century specific interview. Ago painting quickly low relate nation will.\nFree minute hand apply nice. Act range lead against. Structure worker decision participant.",
+        "bio": "Might treat herself these concern tonight face. Organization stop adult fight mind choose. Here everything during vote full point able."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
