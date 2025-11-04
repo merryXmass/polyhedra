@@ -1,0 +1,25 @@
+{
+    "name": "David Campbell",
+    "age": 16,
+    "address": {
+        "street": "Stephanie Rapid",
+        "city": "Port Brenttown",
+        "state": "Oregon",
+        "zip": "73873"
+    },
+    "contact": {
+        "phone": "+1-799-394-0877x4860",
+        "servicePhone": "800853222"
+    },
+    "birthday": "2009-09-07",
+    "ip": "23.167.230.58",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise school around trial final view. Race but organization value return. Fly since network garden country. Able this lawyer begin.",
+        "bio": "Read when want opportunity often manage. Near factor economic turn billion husband."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
